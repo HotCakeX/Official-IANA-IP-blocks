@@ -1,7 +1,7 @@
-2|ripencc|1796079599|168228|19700101|20261130|+0100
-ripencc|*|ipv4|*|101043|summary
-ripencc|*|asn|*|40301|summary
-ripencc|*|ipv6|*|26884|summary
+2|ripencc|1796165999|168245|19700101|20261201|+0100
+ripencc|*|ipv4|*|101059|summary
+ripencc|*|asn|*|40305|summary
+ripencc|*|ipv6|*|26881|summary
 ripencc|PS|ipv4|1.178.112.0|4096|20071126|allocated
 ripencc|PS|ipv4|1.178.128.0|4096|20071126|allocated
 ripencc|PS|ipv4|1.178.208.0|4096|20100625|allocated
@@ -376,7 +376,6 @@ ripencc|GB|ipv4|2.152.96.0|1024|20101103|allocated
 ripencc|ES|ipv4|2.152.100.0|1024|20101103|allocated
 ripencc|FR|ipv4|2.152.104.0|2048|20101103|allocated
 ripencc|ES|ipv4|2.152.112.0|4096|20101103|allocated
-ripencc|ES|ipv4|2.152.128.0|8192|20101103|allocated
 ripencc|ES|ipv4|2.152.160.0|4096|20101103|allocated
 ripencc|FR|ipv4|2.152.176.0|1024|20101103|allocated
 ripencc|FR|ipv4|2.152.180.0|512|20101103|allocated
@@ -2664,7 +2663,8 @@ ripencc|US|ipv4|31.42.112.0|1024|20110328|allocated
 ripencc|FR|ipv4|31.42.116.0|1024|20110328|allocated
 ripencc|UA|ipv4|31.42.120.0|2048|20110328|allocated
 ripencc|US|ipv4|31.42.128.0|8192|20110218|allocated
-ripencc|UA|ipv4|31.43.164.0|512|20110301|allocated
+ripencc|FR|ipv4|31.43.164.0|256|20110301|allocated
+ripencc|UA|ipv4|31.43.165.0|256|20110301|allocated
 ripencc|FR|ipv4|31.43.166.0|512|20110301|allocated
 ripencc|FR|ipv4|31.43.174.0|512|20110301|allocated
 ripencc|NL|ipv4|31.44.0.0|2048|20110222|allocated
@@ -15696,7 +15696,8 @@ ripencc|FI|ipv4|80.220.0.0|262144|20020327|allocated
 ripencc|ES|ipv4|80.224.0.0|32768|20010928|allocated
 ripencc|ES|ipv4|80.224.128.0|8192|20010928|allocated
 ripencc|ES|ipv4|80.224.160.0|4096|20010928|allocated
-ripencc|ES|ipv4|80.224.176.0|1024|20010928|allocated
+ripencc|ES|ipv4|80.224.176.0|512|20010928|allocated
+ripencc|DE|ipv4|80.224.178.0|512|20010928|allocated
 ripencc|AE|ipv4|80.224.180.0|512|20010928|allocated
 ripencc|ES|ipv4|80.224.182.0|512|20010928|allocated
 ripencc|ES|ipv4|80.224.184.0|1024|20010928|allocated
@@ -29507,7 +29508,7 @@ ripencc|PL|ipv4|93.154.128.0|32768|20100304|allocated
 ripencc|TR|ipv4|93.155.0.0|32768|20080527|allocated
 ripencc|BG|ipv4|93.155.128.0|32768|20080528|allocated
 ripencc|ES|ipv4|93.156.0.0|65536|20080207|allocated
-ripencc|UA|ipv4|93.157.12.0|1024|20080519|allocated
+ripencc|RU|ipv4|93.157.12.0|1024|20080519|allocated
 ripencc|CH|ipv4|93.157.32.0|2048|20080603|allocated
 ripencc|SC|ipv4|93.157.104.0|256|20210823|allocated
 ripencc|AE|ipv4|93.157.105.0|256|20210823|allocated
@@ -30187,7 +30188,9 @@ ripencc|RU|ipv4|94.100.192.0|4096|20080801|allocated
 ripencc|UA|ipv4|94.100.208.0|4096|20080801|allocated
 ripencc|GE|ipv4|94.100.224.0|4096|20080804|allocated
 ripencc|DE|ipv4|94.100.240.0|4096|20080804|allocated
-ripencc|FI|ipv4|94.101.0.0|2048|20080807|allocated
+ripencc|FI|ipv4|94.101.0.0|512|20080807|allocated
+ripencc|DE|ipv4|94.101.2.0|512|20080807|allocated
+ripencc|FI|ipv4|94.101.4.0|1024|20080807|allocated
 ripencc|FI|ipv4|94.101.8.0|512|20080807|allocated
 ripencc|IS|ipv4|94.101.10.0|256|20080807|allocated
 ripencc|RO|ipv4|94.101.11.0|256|20080807|allocated
@@ -31696,7 +31699,9 @@ ripencc|BY|ipv4|95.130.80.0|2048|20090304|allocated
 ripencc|PS|ipv4|95.130.88.0|2048|20090304|allocated
 ripencc|GB|ipv4|95.130.96.0|2048|20090305|allocated
 ripencc|GB|ipv4|95.130.104.0|2048|20090305|allocated
-ripencc|DE|ipv4|95.130.112.0|1024|20090306|allocated
+ripencc|DE|ipv4|95.130.112.0|512|20090306|allocated
+ripencc|DE|ipv4|95.130.114.0|256|20090306|allocated
+ripencc|SE|ipv4|95.130.115.0|256|20090306|allocated
 ripencc|DE|ipv4|95.130.116.0|512|20090306|allocated
 ripencc|DE|ipv4|95.130.118.0|256|20090306|allocated
 ripencc|DE|ipv4|95.130.119.0|256|20090306|allocated
@@ -32670,6 +32675,7 @@ ripencc|NL|ipv4|103.213.212.0|1024|20160405|allocated
 ripencc|JP|ipv4|103.213.248.0|1024|20160406|allocated
 ripencc|GB|ipv4|103.214.44.0|1024|20160408|allocated
 ripencc|US|ipv4|103.214.68.0|1024|20160408|allocated
+ripencc|GB|ipv4|103.214.72.0|1024|20160411|allocated
 ripencc|DE|ipv4|103.214.180.0|1024|20160413|allocated
 ripencc|PS|ipv4|103.215.4.0|1024|20160419|allocated
 ripencc|ES|ipv4|103.215.98.0|512|20160421|allocated
@@ -34460,6 +34466,7 @@ ripencc|NL|ipv4|130.78.184.0|2048|19880624|allocated
 ripencc|IT|ipv4|130.78.220.0|512|19880624|allocated
 ripencc|FR|ipv4|130.93.0.0|32768|19930709|allocated
 ripencc|FR|ipv4|130.93.128.0|16384|19930709|allocated
+ripencc|HU|ipv4|130.93.192.0|16384|19930709|allocated
 ripencc|GB|ipv4|130.107.0.0|65536|19880722|allocated
 ripencc|SE|ipv4|130.110.0.0|65536|19880727|allocated
 ripencc|GB|ipv4|130.131.0.0|65536|19880812|allocated
@@ -34814,6 +34821,7 @@ ripencc|RU|ipv4|136.234.126.0|256|19891003|allocated
 ripencc|US|ipv4|136.242.96.0|8192|19891005|allocated
 ripencc|RO|ipv4|136.255.0.0|65536|20120517|allocated
 ripencc|RU|ipv4|137.22.144.0|2048|19891011|allocated
+ripencc|RU|ipv4|137.22.153.0|256|19891011|allocated
 ripencc|GB|ipv4|137.22.160.0|8192|19891011|allocated
 ripencc|GB|ipv4|137.49.192.0|8192|19891101|allocated
 ripencc|IN|ipv4|137.59.4.0|1024|20151022|allocated
@@ -35131,7 +35139,7 @@ ripencc|GB|ipv4|141.105.192.0|16384|20110628|allocated
 ripencc|KZ|ipv4|141.133.134.0|512|19921027|allocated
 ripencc|KZ|ipv4|141.133.142.0|512|19921027|allocated
 ripencc|KZ|ipv4|141.133.144.0|1024|19921027|allocated
-ripencc|KG|ipv4|141.133.158.0|512|19921027|allocated
+ripencc|BY|ipv4|141.133.158.0|512|19921027|allocated
 ripencc|KZ|ipv4|141.133.160.0|2048|19921027|allocated
 ripencc|KZ|ipv4|141.133.168.0|1024|19921027|allocated
 ripencc|EE|ipv4|141.133.172.0|1024|19921027|allocated
@@ -45025,7 +45033,7 @@ ripencc|CH|ipv4|185.82.60.0|1024|20190314|allocated
 ripencc|IR|ipv4|185.82.64.0|1024|20141223|allocated
 ripencc|IL|ipv4|185.82.68.0|1024|20141223|allocated
 ripencc|NL|ipv4|185.82.72.0|1024|20190220|allocated
-ripencc|GB|ipv4|185.82.76.0|1024|20141223|allocated
+ripencc|NL|ipv4|185.82.76.0|1024|20141223|allocated
 ripencc|ES|ipv4|185.82.80.0|1024|20141223|allocated
 ripencc|DE|ipv4|185.82.84.0|1024|20141223|allocated
 ripencc|NL|ipv4|185.82.88.0|1024|20141223|allocated
@@ -53323,7 +53331,6 @@ ripencc|NL|ipv4|185.197.188.0|1024|20170403|allocated
 ripencc|DE|ipv4|185.197.192.0|1024|20170403|allocated
 ripencc|TR|ipv4|185.197.196.0|1024|20170403|allocated
 ripencc|ES|ipv4|185.197.200.0|1024|20170404|allocated
-ripencc|IL|ipv4|185.197.204.0|1024|20170404|allocated
 ripencc|NO|ipv4|185.197.208.0|512|20170404|allocated
 ripencc|NO|ipv4|185.197.210.0|256|20170404|allocated
 ripencc|NO|ipv4|185.197.211.0|256|20170404|allocated
@@ -61591,6 +61598,7 @@ ripencc|MD|ipv4|193.84.26.0|256|20240111|allocated
 ripencc|ES|ipv4|193.84.30.0|256|20191115|allocated
 ripencc|ES|ipv4|193.84.48.0|512|20191010|allocated
 ripencc|GB|ipv4|193.84.51.0|256|20060209|allocated
+ripencc|IL|ipv4|193.84.67.0|256|20261201|allocated
 ripencc|ES|ipv4|193.84.70.0|256|20191115|allocated
 ripencc|RU|ipv4|193.84.71.0|256|20221128|allocated
 ripencc|ES|ipv4|193.84.74.0|256|20191115|allocated
@@ -70430,6 +70438,7 @@ ripencc|MD|ipv4|206.15.48.0|4096|19950519|allocated
 ripencc|GB|ipv4|206.24.128.0|8192|19950524|allocated
 ripencc|GB|ipv4|206.28.184.0|2048|19950510|allocated
 ripencc|GB|ipv4|206.29.144.0|4096|19950524|allocated
+ripencc|HK|ipv4|206.44.192.0|8192|19950607|allocated
 ripencc|US|ipv4|206.53.0.0|1024|19950620|allocated
 ripencc|GB|ipv4|206.71.159.0|256|20200430|allocated
 ripencc|GB|ipv4|206.96.64.0|8192|19950815|allocated
@@ -70665,7 +70674,7 @@ ripencc|KW|ipv4|212.6.37.0|256|20200122|allocated
 ripencc|CZ|ipv4|212.6.38.0|256|20200122|allocated
 ripencc|FR|ipv4|212.6.39.0|256|20200122|allocated
 ripencc|DE|ipv4|212.6.40.0|256|20200122|allocated
-ripencc|DE|ipv4|212.6.41.0|256|20200122|allocated
+ripencc|AE|ipv4|212.6.41.0|256|20200122|allocated
 ripencc|US|ipv4|212.6.42.0|256|20250117|allocated
 ripencc|DE|ipv4|212.6.43.0|256|20200123|allocated
 ripencc|LV|ipv4|212.6.44.0|256|20200123|allocated
@@ -83695,7 +83704,6 @@ ripencc|FR|ipv4|130.84.0.0|65536|19880705|assigned
 ripencc|GB|ipv4|130.88.0.0|65536|19880705|assigned
 ripencc|NL|ipv4|130.89.0.0|65536|19910412|assigned
 ripencc|CH|ipv4|130.92.0.0|65536|19880706|assigned
-ripencc|HU|ipv4|130.93.192.0|16384|19930709|assigned
 ripencc|FR|ipv4|130.98.0.0|65536|20050401|assigned
 ripencc|SE|ipv4|130.100.0.0|65536|19880715|assigned
 ripencc|BE|ipv4|130.104.0.0|65536|19880719|assigned
@@ -83786,6 +83794,7 @@ ripencc|NL|ipv4|131.155.0.0|65536|19881202|assigned
 ripencc|DE|ipv4|131.159.0.0|65536|19881207|assigned
 ripencc|FI|ipv4|131.160.0.0|65536|19881209|assigned
 ripencc|AM|ipv4|131.162.72.0|2048|19981209|assigned
+ripencc|AT|ipv4|131.162.112.0|2048|19881209|assigned
 ripencc|FR|ipv4|131.162.144.0|2048|19881209|assigned
 ripencc|DK|ipv4|131.164.0.0|65536|19881213|assigned
 ripencc|DK|ipv4|131.165.0.0|65536|19881213|assigned
@@ -83984,7 +83993,9 @@ ripencc|IL|ipv4|136.148.136.0|1024|20040414|assigned
 ripencc|IT|ipv4|136.148.140.0|1024|20040414|assigned
 ripencc|GB|ipv4|136.148.144.0|1024|20040414|assigned
 ripencc|GB|ipv4|136.148.148.0|1024|20040414|assigned
-ripencc|GB|ipv4|136.148.160.0|8192|20040414|assigned
+ripencc|GB|ipv4|136.148.160.0|4096|20040414|assigned
+ripencc|DE|ipv4|136.148.176.0|256|20040414|assigned
+ripencc|GB|ipv4|136.148.177.0|3840|20040414|assigned
 ripencc|SE|ipv4|136.148.208.0|4096|20040414|assigned
 ripencc|GB|ipv4|136.148.224.0|8192|20040414|assigned
 ripencc|SE|ipv4|136.155.0.0|65536|20040414|assigned
@@ -84008,7 +84019,6 @@ ripencc|DE|ipv4|136.243.0.0|65536|20040414|assigned
 ripencc|NL|ipv4|137.17.0.0|65536|19891010|assigned
 ripencc|SC|ipv4|137.22.128.0|4096|19891011|assigned
 ripencc|TJ|ipv4|137.22.152.0|256|19891011|assigned
-ripencc|RU|ipv4|137.22.153.0|256|19891011|assigned
 ripencc|RU|ipv4|137.22.154.0|512|19891011|assigned
 ripencc|RU|ipv4|137.22.156.0|256|19891011|assigned
 ripencc|RU|ipv4|137.22.157.0|256|19891011|assigned
@@ -84023,7 +84033,7 @@ ripencc|NL|ipv4|137.44.64.0|8192|19891025|assigned
 ripencc|GB|ipv4|137.44.96.0|4096|19891025|assigned
 ripencc|GB|ipv4|137.44.112.0|2048|19891025|assigned
 ripencc|DE|ipv4|137.44.120.0|2048|19891025|assigned
-ripencc|GB|ipv4|137.44.128.0|32768|19891025|assigned
+ripencc|AM|ipv4|137.44.128.0|32768|19891025|assigned
 ripencc|NO|ipv4|137.47.0.0|65536|19960111|assigned
 ripencc|GB|ipv4|137.50.0.0|65536|19910308|assigned
 ripencc|NL|ipv4|137.55.0.0|65536|19891102|assigned
@@ -84580,7 +84590,9 @@ ripencc|IT|ipv4|145.11.24.0|2048|19930901|assigned
 ripencc|DK|ipv4|145.11.32.0|2048|19930901|assigned
 ripencc|NL|ipv4|145.11.48.0|4096|19930901|assigned
 ripencc|DE|ipv4|145.11.64.0|16384|19930901|assigned
-ripencc|NL|ipv4|145.11.128.0|5120|19930901|assigned
+ripencc|NL|ipv4|145.11.128.0|4096|19930901|assigned
+ripencc|ES|ipv4|145.11.144.0|256|19930901|assigned
+ripencc|NL|ipv4|145.11.145.0|768|19930901|assigned
 ripencc|GB|ipv4|145.11.148.0|1024|19930901|assigned
 ripencc|NL|ipv4|145.11.152.0|2048|19930901|assigned
 ripencc|NL|ipv4|145.11.192.0|16384|19930901|assigned
@@ -85046,7 +85058,8 @@ ripencc|DE|ipv4|149.170.176.0|2048|19910509|assigned
 ripencc|GB|ipv4|149.170.184.0|4096|19910509|assigned
 ripencc|NO|ipv4|149.170.200.0|2048|19910509|assigned
 ripencc|GB|ipv4|149.170.208.0|4096|19910509|assigned
-ripencc|PL|ipv4|149.170.224.0|1024|19910509|assigned
+ripencc|PL|ipv4|149.170.224.0|512|19910509|assigned
+ripencc|PL|ipv4|149.170.226.0|512|19910509|assigned
 ripencc|PL|ipv4|149.170.228.0|256|19910509|assigned
 ripencc|GB|ipv4|149.170.229.0|256|19910509|assigned
 ripencc|GB|ipv4|149.170.230.0|6656|19910509|assigned
@@ -85176,7 +85189,10 @@ ripencc|NL|ipv4|150.237.66.0|5376|19910812|assigned
 ripencc|NL|ipv4|150.237.87.0|256|19910812|assigned
 ripencc|NL|ipv4|150.237.88.0|1792|19910812|assigned
 ripencc|CH|ipv4|150.237.95.0|256|19910812|assigned
-ripencc|NL|ipv4|150.237.96.0|5120|19910812|assigned
+ripencc|NL|ipv4|150.237.96.0|4096|19910812|assigned
+ripencc|DE|ipv4|150.237.112.0|256|19910812|assigned
+ripencc|NL|ipv4|150.237.113.0|256|19910812|assigned
+ripencc|IT|ipv4|150.237.114.0|512|19910812|assigned
 ripencc|DE|ipv4|150.237.116.0|256|19910812|assigned
 ripencc|DE|ipv4|150.237.117.0|256|19910812|assigned
 ripencc|BE|ipv4|150.237.118.0|512|19910812|assigned
@@ -85214,7 +85230,8 @@ ripencc|GB|ipv4|150.251.120.0|1024|19910819|assigned
 ripencc|AT|ipv4|150.251.128.0|256|19910819|assigned
 ripencc|NL|ipv4|150.251.129.0|256|19910819|assigned
 ripencc|IT|ipv4|150.251.130.0|256|19910819|assigned
-ripencc|NL|ipv4|150.251.131.0|7424|19910819|assigned
+ripencc|ES|ipv4|150.251.131.0|256|19910819|assigned
+ripencc|NL|ipv4|150.251.132.0|7168|19910819|assigned
 ripencc|IQ|ipv4|150.251.176.0|4096|19910819|assigned
 ripencc|GB|ipv4|150.251.208.0|4096|19910819|assigned
 ripencc|IL|ipv4|150.251.232.0|2048|19910819|assigned
@@ -87130,7 +87147,7 @@ ripencc|NO|ipv4|185.1.12.0|256|20130411|assigned
 ripencc|RU|ipv4|185.1.13.0|256|20130624|assigned
 ripencc|FR|ipv4|185.1.14.0|256|20250318|assigned
 ripencc|AE|ipv4|185.1.15.0|256|20130715|assigned
-ripencc|UA|ipv4|185.1.16.0|256|20130717|assigned
+ripencc|RU|ipv4|185.1.16.0|256|20130717|assigned
 ripencc|PL|ipv4|185.1.17.0|256|20130821|assigned
 ripencc|DE|ipv4|185.1.18.0|256|20130912|assigned
 ripencc|RU|ipv4|185.1.19.0|256|20131011|assigned
@@ -88202,7 +88219,6 @@ ripencc|DE|ipv4|192.76.130.0|256|19900917|assigned
 ripencc|DE|ipv4|192.76.131.0|256|19900917|assigned
 ripencc|DE|ipv4|192.76.132.0|256|19900917|assigned
 ripencc|DE|ipv4|192.76.134.0|256|19921103|assigned
-ripencc|DE|ipv4|192.76.135.0|256|19900917|assigned
 ripencc|DE|ipv4|192.76.136.0|256|19900917|assigned
 ripencc|DE|ipv4|192.76.137.0|256|19900917|assigned
 ripencc|DE|ipv4|192.76.138.0|256|20120627|assigned
@@ -88384,7 +88400,6 @@ ripencc|GB|ipv4|192.91.211.0|256|19910118|assigned
 ripencc|SE|ipv4|192.91.214.0|5120|19910118|assigned
 ripencc|CH|ipv4|192.91.236.0|2816|19910118|assigned
 ripencc|CH|ipv4|192.91.247.0|256|19840101|assigned
-ripencc|FR|ipv4|192.92.86.0|256|19910123|assigned
 ripencc|IE|ipv4|192.92.94.0|256|19930901|assigned
 ripencc|IT|ipv4|192.92.104.0|768|19910123|assigned
 ripencc|NL|ipv4|192.92.108.0|256|19910125|assigned
@@ -92707,7 +92722,8 @@ ripencc|GB|ipv4|193.131.114.0|512|19940505|assigned
 ripencc|GB|ipv4|193.132.116.0|1024|19940704|assigned
 ripencc|GB|ipv4|193.133.28.0|512|19941104|assigned
 ripencc|CH|ipv4|193.134.0.0|1024|19970528|assigned
-ripencc|CH|ipv4|193.134.8.0|6144|19970528|assigned
+ripencc|CH|ipv4|193.134.8.0|2048|19970528|assigned
+ripencc|CH|ipv4|193.134.16.0|4096|19970528|assigned
 ripencc|CH|ipv4|193.134.32.0|1024|19970528|assigned
 ripencc|CH|ipv4|193.134.64.0|4096|19970528|assigned
 ripencc|CH|ipv4|193.134.80.0|2048|19970528|assigned
@@ -94724,7 +94740,7 @@ ripencc|RU|ipv4|193.254.224.0|512|20100324|assigned
 ripencc|RU|ipv4|193.254.226.0|512|20101027|assigned
 ripencc|TR|ipv4|193.254.228.0|512|20020918|assigned
 ripencc|RO|ipv4|193.254.230.0|512|20020918|assigned
-ripencc|UA|ipv4|193.254.232.0|512|20020923|assigned
+ripencc|RU|ipv4|193.254.232.0|512|20020923|assigned
 ripencc|DE|ipv4|193.254.236.0|512|20020924|assigned
 ripencc|PL|ipv4|193.254.238.0|512|20110907|assigned
 ripencc|IT|ipv4|193.254.240.0|512|20020924|assigned
@@ -103421,7 +103437,7 @@ ripencc|RU|asn|12768|1|19991102|allocated
 ripencc|RU|asn|12770|1|19991103|allocated
 ripencc|FR|asn|12771|1|19991104|allocated
 ripencc|RU|asn|12772|1|20050707|allocated
-ripencc|UA|asn|12773|1|20020930|allocated
+ripencc|RU|asn|12773|1|20020930|allocated
 ripencc|PL|asn|12774|1|20080408|allocated
 ripencc|GB|asn|12775|1|19991105|allocated
 ripencc|CH|asn|12776|1|19991105|allocated
@@ -107076,7 +107092,6 @@ ripencc|DE|asn|32947|1|20040826|allocated
 ripencc|DE|asn|33171|1|20181119|allocated
 ripencc|PL|asn|33795|1|20150508|allocated
 ripencc|DK|asn|33796|1|20040802|allocated
-ripencc|RU|asn|33797|1|20110705|allocated
 ripencc|FI|asn|33801|1|20150508|allocated
 ripencc|IL|asn|33802|1|20040803|allocated
 ripencc|DE|asn|33806|1|20121001|allocated
@@ -107585,7 +107600,6 @@ ripencc|FR|asn|34542|1|20191122|allocated
 ripencc|RO|asn|34543|1|20050210|allocated
 ripencc|PL|asn|34544|1|20050210|allocated
 ripencc|RU|asn|34545|1|20191122|allocated
-ripencc|PL|asn|34546|1|20050210|allocated
 ripencc|MK|asn|34547|1|20090227|allocated
 ripencc|DE|asn|34548|1|20050211|allocated
 ripencc|DE|asn|34549|1|20050211|allocated
@@ -112212,7 +112226,6 @@ ripencc|UA|asn|44434|1|20080121|allocated
 ripencc|IL|asn|44435|1|20080121|allocated
 ripencc|IR|asn|44436|1|20200305|allocated
 ripencc|NL|asn|44437|1|20220408|allocated
-ripencc|DE|asn|44438|1|20080121|allocated
 ripencc|NL|asn|44439|1|20111003|allocated
 ripencc|PL|asn|44440|1|20080121|allocated
 ripencc|LV|asn|44441|1|20080122|allocated
@@ -113199,7 +113212,7 @@ ripencc|FR|asn|47599|1|20080718|allocated
 ripencc|FR|asn|47600|1|20230901|allocated
 ripencc|RO|asn|47602|1|20080718|allocated
 ripencc|IR|asn|47603|1|20230901|allocated
-ripencc|UA|asn|47604|1|20080721|allocated
+ripencc|RU|asn|47604|1|20080721|allocated
 ripencc|FI|asn|47605|1|20080721|allocated
 ripencc|SA|asn|47606|1|20080721|allocated
 ripencc|TR|asn|47607|1|20080721|allocated
@@ -119492,7 +119505,6 @@ ripencc|GB|asn|59836|1|20140909|allocated
 ripencc|GB|asn|59839|1|20220613|allocated
 ripencc|RU|asn|59840|1|20140908|allocated
 ripencc|MD|asn|59841|1|20191206|allocated
-ripencc|FR|asn|59842|1|20140905|allocated
 ripencc|DE|asn|59843|1|20140905|allocated
 ripencc|DE|asn|59845|1|20140905|allocated
 ripencc|RU|asn|59846|1|20140904|allocated
@@ -119990,7 +120002,7 @@ ripencc|IR|asn|60423|1|20211208|allocated
 ripencc|PL|asn|60425|1|20130722|allocated
 ripencc|GB|asn|60426|1|20130722|allocated
 ripencc|FR|asn|60427|1|20140721|allocated
-ripencc|UA|asn|60429|1|20130719|allocated
+ripencc|RU|asn|60429|1|20130719|allocated
 ripencc|RU|asn|60430|1|20130718|allocated
 ripencc|GB|asn|60431|1|20230601|allocated
 ripencc|IT|asn|60432|1|20130718|allocated
@@ -120289,7 +120301,6 @@ ripencc|GB|asn|60758|1|20130516|allocated
 ripencc|GB|asn|60759|1|20210430|allocated
 ripencc|GB|asn|60760|1|20130516|allocated
 ripencc|RO|asn|60761|1|20190228|allocated
-ripencc|HR|asn|60762|1|20130516|allocated
 ripencc|RU|asn|60763|1|20130516|allocated
 ripencc|RU|asn|60764|1|20130516|allocated
 ripencc|MT|asn|60765|1|20130516|allocated
@@ -124323,7 +124334,7 @@ ripencc|SC|asn|199835|1|20260320|allocated
 ripencc|IL|asn|199836|1|20230215|allocated
 ripencc|IT|asn|199837|1|20140110|allocated
 ripencc|IT|asn|199838|1|20140109|allocated
-ripencc|LU|asn|199839|1|20230215|allocated
+ripencc|BE|asn|199839|1|20230215|allocated
 ripencc|AU|asn|199840|1|20230215|allocated
 ripencc|ES|asn|199841|1|20230215|allocated
 ripencc|PL|asn|199842|1|20140108|allocated
@@ -126161,7 +126172,6 @@ ripencc|AT|asn|201759|1|20140724|allocated
 ripencc|TR|asn|201760|1|20260203|allocated
 ripencc|CZ|asn|201761|1|20140724|allocated
 ripencc|GB|asn|201762|1|20140723|allocated
-ripencc|MO|asn|201763|1|20260202|allocated
 ripencc|DE|asn|201764|1|20140723|allocated
 ripencc|GB|asn|201765|1|20260202|allocated
 ripencc|NL|asn|201766|1|20140722|allocated
@@ -127820,7 +127830,6 @@ ripencc|DE|asn|203507|1|20151222|allocated
 ripencc|PL|asn|203508|1|20151222|allocated
 ripencc|RU|asn|203509|1|20151222|allocated
 ripencc|RU|asn|203510|1|20151222|allocated
-ripencc|TR|asn|203511|1|20220802|allocated
 ripencc|RS|asn|203512|1|20151221|allocated
 ripencc|SG|asn|203513|1|20251124|allocated
 ripencc|RU|asn|203514|1|20151221|allocated
@@ -131613,7 +131622,7 @@ ripencc|SE|asn|207494|1|20200123|allocated
 ripencc|ES|asn|207495|1|20200123|allocated
 ripencc|RU|asn|207496|1|20200123|allocated
 ripencc|TR|asn|207497|1|20250602|allocated
-ripencc|DE|asn|207498|1|20200122|allocated
+ripencc|AE|asn|207498|1|20200122|allocated
 ripencc|DE|asn|207499|1|20220311|allocated
 ripencc|PL|asn|207500|1|20200122|allocated
 ripencc|RU|asn|207501|1|20200122|allocated
@@ -132012,7 +132021,6 @@ ripencc|DE|asn|207943|1|20220302|allocated
 ripencc|ES|asn|207944|1|20191029|allocated
 ripencc|CZ|asn|207945|1|20220527|allocated
 ripencc|DE|asn|207946|1|20191029|allocated
-ripencc|SE|asn|207947|1|20220302|allocated
 ripencc|FR|asn|207948|1|20191029|allocated
 ripencc|FR|asn|207949|1|20191029|allocated
 ripencc|HU|asn|207950|1|20191028|allocated
@@ -138446,7 +138454,6 @@ ripencc|HK|asn|214989|1|20240502|allocated
 ripencc|AZ|asn|214990|1|20240502|allocated
 ripencc|IL|asn|214991|1|20240501|allocated
 ripencc|IR|asn|214993|1|20240501|allocated
-ripencc|ES|asn|214994|1|20250904|allocated
 ripencc|DE|asn|214996|1|20240430|allocated
 ripencc|DE|asn|214997|1|20240430|allocated
 ripencc|IR|asn|214998|1|20260107|allocated
@@ -138910,7 +138917,6 @@ ripencc|GB|asn|215527|1|20240212|allocated
 ripencc|FR|asn|215528|1|20240212|allocated
 ripencc|FR|asn|215529|1|20240212|allocated
 ripencc|TW|asn|215530|1|20240212|allocated
-ripencc|TR|asn|215531|1|20250324|allocated
 ripencc|TJ|asn|215533|1|20240212|allocated
 ripencc|RU|asn|215534|1|20240212|allocated
 ripencc|IR|asn|215535|1|20240212|allocated
@@ -139109,7 +139115,6 @@ ripencc|NL|asn|215747|1|20250903|allocated
 ripencc|TH|asn|215748|1|20250702|allocated
 ripencc|TR|asn|215749|1|20251104|allocated
 ripencc|CN|asn|215750|1|20240109|allocated
-ripencc|RU|asn|215751|1|20260128|allocated
 ripencc|CN|asn|215752|1|20250903|allocated
 ripencc|FR|asn|215753|1|20240109|allocated
 ripencc|GB|asn|215754|1|20250610|allocated
@@ -139755,6 +139760,21 @@ ripencc|SY|asn|216472|1|20250909|allocated
 ripencc|KZ|asn|216473|1|20250710|allocated
 ripencc|DE|asn|216474|1|20230814|allocated
 ripencc|US|asn|216475|1|20230814|allocated
+ripencc|TR|asn|217916|1|20261201|allocated
+ripencc|BR|asn|217917|1|20261201|allocated
+ripencc|US|asn|217918|1|20261201|allocated
+ripencc|HK|asn|217919|1|20261201|allocated
+ripencc|NL|asn|217920|1|20261201|allocated
+ripencc|TR|asn|217921|1|20261201|allocated
+ripencc|DE|asn|217922|1|20261201|allocated
+ripencc|LV|asn|217923|1|20261201|allocated
+ripencc|AM|asn|217924|1|20261201|allocated
+ripencc|GB|asn|217925|1|20261201|allocated
+ripencc|AE|asn|217926|1|20261201|allocated
+ripencc|GB|asn|217927|1|20261201|allocated
+ripencc|RO|asn|217928|1|20261201|allocated
+ripencc|RU|asn|217929|1|20261201|allocated
+ripencc|CA|asn|217930|1|20261201|allocated
 ripencc|PL|asn|217931|1|20261130|allocated
 ripencc|PL|asn|217932|1|20261130|allocated
 ripencc|GB|asn|217933|1|20261130|allocated
@@ -143636,7 +143656,6 @@ ripencc|RU|ipv6|2a00:ea20::|29|20130924|allocated
 ripencc|GB|ipv6|2a00:ea40::|32|20120501|allocated
 ripencc|GB|ipv6|2a00:ea60::|32|20130924|allocated
 ripencc|FR|ipv6|2a00:ea80::|32|20110531|allocated
-ripencc|FR|ipv6|2a00:eaa0::|32|20130924|allocated
 ripencc|GB|ipv6|2a00:eac0::|32|20120501|allocated
 ripencc|DE|ipv6|2a00:eae0::|29|20130925|allocated
 ripencc|NL|ipv6|2a00:eb00::|32|20110222|allocated
@@ -144656,7 +144675,6 @@ ripencc|FR|ipv6|2a01:9940::|32|20120803|allocated
 ripencc|BE|ipv6|2a01:9960::|32|20140220|allocated
 ripencc|CH|ipv6|2a01:9980::|32|20110629|allocated
 ripencc|DE|ipv6|2a01:99a0::|32|20140221|allocated
-ripencc|KZ|ipv6|2a01:99e0::|32|20140221|allocated
 ripencc|IT|ipv6|2a01:9a00::|32|20110201|allocated
 ripencc|TR|ipv6|2a01:9a20::|32|20140221|allocated
 ripencc|NL|ipv6|2a01:9a40::|29|20260318|allocated
@@ -149766,7 +149784,6 @@ ripencc|GI|ipv6|2a05:8c00::|29|20141222|allocated
 ripencc|FI|ipv6|2a05:8c40::|29|20141223|allocated
 ripencc|NL|ipv6|2a05:8c80::|29|20190220|allocated
 ripencc|BG|ipv6|2a05:8cc0::|29|20141223|allocated
-ripencc|GB|ipv6|2a05:8d00::|29|20141223|allocated
 ripencc|PL|ipv6|2a05:8d40::|29|20241031|allocated
 ripencc|IE|ipv6|2a05:8d80::|29|20141223|allocated
 ripencc|UA|ipv6|2a05:8dc0::|29|20190206|allocated
@@ -153721,7 +153738,6 @@ ripencc|NL|ipv6|2a0a:7d40::|32|20170403|allocated
 ripencc|BY|ipv6|2a0a:7d80::|29|20161125|allocated
 ripencc|ES|ipv6|2a0a:7dc0::|29|20170404|allocated
 ripencc|AE|ipv6|2a0a:7e00::|29|20160901|allocated
-ripencc|IL|ipv6|2a0a:7e40::|29|20170404|allocated
 ripencc|RU|ipv6|2a0a:7e80::|29|20161125|allocated
 ripencc|ES|ipv6|2a0a:7ec0::|29|20170404|allocated
 ripencc|US|ipv6|2a0a:7f00::|29|20260720|allocated
@@ -156853,7 +156869,7 @@ ripencc|BG|ipv6|2a0d:9a00::|29|20171101|allocated
 ripencc|CY|ipv6|2a0d:9a40::|32|20260415|allocated
 ripencc|SE|ipv6|2a0d:9a80::|29|20180220|allocated
 ripencc|SC|ipv6|2a0d:9ac0::|29|20180928|allocated
-ripencc|DE|ipv6|2a0d:9b00::|32|20200122|allocated
+ripencc|AE|ipv6|2a0d:9b00::|32|20200122|allocated
 ripencc|IT|ipv6|2a0d:9b40::|29|20180928|allocated
 ripencc|GB|ipv6|2a0d:9b80::|29|20180220|allocated
 ripencc|FR|ipv6|2a0d:9bc0::|29|20180928|allocated
@@ -163397,11 +163413,14 @@ ripencc|AE|ipv6|2a14:1e00::|29|20231027|allocated
 ripencc|TR|ipv6|2a14:1e40::|29|20240312|allocated
 ripencc|IQ|ipv6|2a14:1e80::|29|20261130|allocated
 ripencc|NL|ipv6|2a14:1ec0::|29|20240313|allocated
+ripencc|KZ|ipv6|2a14:1f00::|29|20261201|allocated
 ripencc|RU|ipv6|2a14:1f40::|32|20240314|allocated
 ripencc|JP|ipv6|2a14:1f80::|29|20231208|allocated
 ripencc|RU|ipv6|2a14:1fc0::|32|20240315|allocated
 ripencc|UA|ipv6|2a14:2000::|29|20231012|allocated
 ripencc|CZ|ipv6|2a14:2040::|29|20240315|allocated
+ripencc|FR|ipv6|2a14:20c0::|29|20261201|allocated
+ripencc|CY|ipv6|2a14:2100::|29|20261201|allocated
 ripencc|FR|ipv6|2a14:2140::|29|20240315|allocated
 ripencc|TR|ipv6|2a14:2180::|29|20231211|allocated
 ripencc|IR|ipv6|2a14:2200::|29|20231027|allocated
@@ -164466,7 +164485,6 @@ ripencc|SE|ipv6|2001:678:784::|48|20180629|assigned
 ripencc|UA|ipv6|2001:678:788::|48|20180629|assigned
 ripencc|DE|ipv6|2001:678:78c::|48|20180702|assigned
 ripencc|UA|ipv6|2001:678:790::|48|20180704|assigned
-ripencc|FR|ipv6|2001:678:794::|48|20180704|assigned
 ripencc|DE|ipv6|2001:678:798::|48|20180705|assigned
 ripencc|IT|ipv6|2001:678:79c::|48|20210310|assigned
 ripencc|GB|ipv6|2001:678:7a0::|48|20241212|assigned
@@ -165847,7 +165865,6 @@ ripencc|DK|ipv6|2001:67c:954::|48|20220223|assigned
 ripencc|LV|ipv6|2001:67c:958::|48|20220223|assigned
 ripencc|RU|ipv6|2001:67c:95c::|48|20220223|assigned
 ripencc|AT|ipv6|2001:67c:960::|48|20220307|assigned
-ripencc|SE|ipv6|2001:67c:964::|48|20220304|assigned
 ripencc|PL|ipv6|2001:67c:968::|48|20220307|assigned
 ripencc|DK|ipv6|2001:67c:96c::|48|20220308|assigned
 ripencc|PL|ipv6|2001:67c:970::|48|20220308|assigned
@@ -167963,7 +167980,7 @@ ripencc|NO|ipv6|2001:7f8:76::|48|20130411|assigned
 ripencc|RU|ipv6|2001:7f8:77::|48|20130422|assigned
 ripencc|DE|ipv6|2001:7f8:79::|48|20240124|assigned
 ripencc|AE|ipv6|2001:7f8:7a::|48|20130715|assigned
-ripencc|UA|ipv6|2001:7f8:7b::|48|20130717|assigned
+ripencc|RU|ipv6|2001:7f8:7b::|48|20130717|assigned
 ripencc|PL|ipv6|2001:7f8:7c::|48|20130821|assigned
 ripencc|RU|ipv6|2001:7f8:7d::|48|20131011|assigned
 ripencc|ES|ipv6|2001:7f8:7e::|48|20131016|assigned
