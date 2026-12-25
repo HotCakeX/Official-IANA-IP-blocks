@@ -62,9 +62,9 @@ struct Package<'a> {
     #[serde(rename = "Country")]
     country: &'a str,
     #[serde(rename = "IP")]
-    ip: &'a str,
+    ip: Cow<'a, str>,
     #[serde(rename = "PrefixLength")]
-    prefix_length: Cow<'a, str>,
+    prefix_length: &'a str,
     #[serde(rename = "Version")]
     version: &'static str,
     /// Numeric value of the parsed IP address, used for sorting only.
@@ -107,7 +107,7 @@ fn main() -> Result<()> {
     export_all(&sorted_ip_data)?;
 
     println!("Exporting Curated Lists");
-    export_curated_lists()?;
+    export_curated_lists(&sorted_ip_data)?;
 
     Ok(())
 }
@@ -200,7 +200,7 @@ fn process_files(contents: &[String]) -> Result<Vec<Package<'_>>> {
 
         handles
             .into_iter()
-            .map(|handle| handle.join().map_err(|_| "Processing thread panicked".into()))
+            .map(|handle| handle.join().map_err(|_| "Processing thread panicked")?)
             .collect::<Result<Vec<_>>>()
     })?;
 
@@ -212,7 +212,7 @@ fn process_files(contents: &[String]) -> Result<Vec<Package<'_>>> {
     Ok(ip_data)
 }
 
-fn parse_source<'a>(content: &'a str, regex: &Regex) -> Vec<Package<'a>> {
+fn parse_source<'a>(content: &'a str, regex: &Regex) -> Result<Vec<Package<'a>>> {
     let mut packages: Vec<Package<'a>> = Vec::new();
 
     for line in content.lines() {
@@ -239,29 +239,37 @@ fn parse_source<'a>(content: &'a str, regex: &Regex) -> Vec<Package<'a>> {
 
         match version {
             IPV4 => {
-                if let Ok(count) = value.parse::<f64>() {
-                    let prefix: f64 = (32.0 - count.log2()).round();
-                    let prefix_length: Cow<'a, str> =
-                        if prefix.is_sign_positive() && prefix <= 32.0 && prefix.fract() == 0.0 {
-                            Cow::Borrowed(PREFIX_STRINGS[prefix as usize])
-                        } else {
-                            Cow::Owned(prefix.to_string())
-                        };
+                // RIR IPv4 values are address counts. The exclusive end can be 2^32.
+                let start: u64 = u64::from(ip.parse::<Ipv4Addr>()?.to_bits());
+                let count: u64 = value.parse()?;
+                if count == 0 || count > (1_u64 << 32) - start {
+                    return Err(format!("Invalid IPv4 allocation: {ip}, count {count}").into());
+                }
+                let end: u64 = start + count;
+                let mut next: u64 = start;
+                while next < end {
+                    // Take the largest aligned CIDR that fits entirely in the remaining range.
+                    let host_bits: u32 = next.trailing_zeros().min((end - next).ilog2());
                     packages.push(Package {
                         country,
-                        ip,
-                        prefix_length,
+                        ip: if next == start {
+                            Cow::Borrowed(ip)
+                        } else {
+                            Cow::Owned(Ipv4Addr::from_bits(next as u32).to_string())
+                        },
+                        prefix_length: PREFIX_STRINGS[(32 - host_bits) as usize],
                         version: IPV4,
-                        address: ip.parse::<Ipv4Addr>().ok().map(|a| u32::from(a) as u128),
+                        address: Some(u128::from(next)),
                         group_rank: 0,
                     });
+                    next += 1_u64 << host_bits;
                 }
             }
             IPV6 => {
                 packages.push(Package {
                     country,
-                    ip,
-                    prefix_length: Cow::Borrowed(value),
+                    ip: Cow::Borrowed(ip),
+                    prefix_length: value,
                     version: IPV6,
                     address: ip.parse::<Ipv6Addr>().ok().map(u128::from),
                     group_rank: 0,
@@ -271,7 +279,7 @@ fn parse_source<'a>(content: &'a str, regex: &Regex) -> Vec<Package<'a>> {
         }
     }
 
-    packages
+    Ok(packages)
 }
 
 /// Sorts by country, then version, then IP address.
@@ -297,7 +305,7 @@ fn sort_ip_data(mut ip_data: Vec<Package>) -> Vec<Package> {
             .cmp(&b.group_rank)
             .then_with(|| match (a.address, b.address) {
                 (Some(addr_a), Some(addr_b)) => addr_a.cmp(&addr_b),
-                _ => a.ip.cmp(b.ip),
+                _ => a.ip.cmp(&b.ip),
             })
     });
 
@@ -353,9 +361,7 @@ fn export_country_data(packages: &[Package]) -> Result<()> {
         if i > 0 {
             txt_content.extend_from_slice(b"\r\n");
         }
-        txt_content.extend_from_slice(p.ip.as_bytes());
-        txt_content.push(b'/');
-        txt_content.extend_from_slice(p.prefix_length.as_bytes());
+        append_cidr(&mut txt_content, p);
     }
     write_file(&format!("./TXT/{}/{}.txt", folder, country), &txt_content)
 }
@@ -520,36 +526,33 @@ fn run_jobs(jobs: Vec<Job>) -> Result<()> {
     })
 }
 
-/// Appends every line of the given TXT file, each followed by CRLF.
-fn append_lines(path: &str, output: &mut String) {
-    if let Ok(txt) = fs::read_to_string(path) {
-        for line in txt.lines() {
-            output.push_str(line);
-            output.push_str("\r\n");
-        }
-    }
+fn append_cidr(output: &mut Vec<u8>, p: &Package<'_>) {
+    output.extend_from_slice(p.ip.as_bytes());
+    output.push(b'/');
+    output.extend_from_slice(p.prefix_length.as_bytes());
 }
 
-/// Read the specified TXT/IPV4 and TXT/IPV6 files for each code,
-/// concatenate their lines, and write two output files under ./Curated-Lists
-/// with CRLF line endings.
-fn build_curated_list(codes: &[&str]) -> String {
-    let mut content: String = String::new();
+/// Use the current sorted allocations for both families, never a stale file or another country's code.
+fn build_curated_list(codes: &[&str], packages: &[Package<'_>]) -> Vec<u8> {
+    let mut content: Vec<u8> = Vec::new();
     for &code in codes {
-        // IPv4
-        append_lines(&format!("./TXT/IPV4/{}.txt", code), &mut content);
-        // IPv6 — note North Korea uses KN in the IPv6 folder
-        let ipv6_code: &str = if code == "KP" { "KN" } else { code };
-        append_lines(&format!("./TXT/IPV6/{}.txt", ipv6_code), &mut content);
+        let start: usize = packages.partition_point(|p| p.country < code);
+        for p in &packages[start..] {
+            if !p.country.eq_ignore_ascii_case(code) {
+                break;
+            }
+            append_cidr(&mut content, p);
+            content.extend_from_slice(b"\r\n");
+        }
     }
     // Lines are joined with CRLF and the file always ends with a trailing CRLF
     if content.is_empty() {
-        content.push_str("\r\n");
+        content.extend_from_slice(b"\r\n");
     }
     content
 }
 
-fn export_curated_lists() -> Result<()> {
+fn export_curated_lists(packages: &[Package<'_>]) -> Result<()> {
     // 1) Ensure output dir exists
     let curated_dir: &str = "./Curated-Lists";
     if !Path::new(curated_dir).exists() {
@@ -566,10 +569,10 @@ fn export_curated_lists() -> Result<()> {
 
     write_file(
         "./Curated-Lists/StateSponsorsOfTerrorism.txt",
-        build_curated_list(&terror_codes).as_bytes(),
+        &build_curated_list(&terror_codes, packages),
     )?;
     write_file(
         "./Curated-Lists/OFACSanctioned.txt",
-        build_curated_list(&ofac_codes).as_bytes(),
+        &build_curated_list(&ofac_codes, packages),
     )
 }
